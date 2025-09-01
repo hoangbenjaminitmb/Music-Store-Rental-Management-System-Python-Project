@@ -1,0 +1,29 @@
+Record ID , Artist , Title , Medium , Genre , Purchase Date
+maf01 , Mafumafu , Sacrifice , CD , Metal , 12/02/2020
+maf03 , Mafumafu , Reincarnation , CD , Metal , 18/08/2018
+maf08 , Mafumafu , Berserk , Vinyl , Metal , 21/06/2016
+yoa01 , Yoasobi , Monster , Tape , Electro House , 04/03/2022
+yoa02 , Yoasobi , Idol , CD , Japanese Pop , 12/06/2023
+dec07 , DECO27 , Ghost Rule , CD , Drum and Bass , 04/06/2017
+dec12 , DECO27 , Hibana , Tape , Rock , 03/02/2018
+hnw09 , Honeyworks , Kawaikute Gomen , Vinyl , Japanese Pop , 03/02/2023
+knr05 , Kanaria , Requiem , CD , Electro House , 03/10/2023
+cse20 , Casey Edwards , Bury the Light , CD , Metal , 10/11/2020
+tmo17 , Tomoya Ohtani , Infinite , CD , Metal , 20/01/2018
+tmo22 , Tomoya Ohtani , Find your Flame , CD , Metal , 01/03/2023
+avc04 , Adventure Club , Rise and Fall , Vinyl , Dubstep , 04/06/2017
+ozn03 , O-Zone , Dragostea Din Tei , Tape , Eurodance , 03/01/2014
+efl65 , Eiffel 65 , Blue (Da Da Dee) , Tape , Eurodance , 05/06/2014
+hms21 , Hoshimachi Suisei , Template , CD , Rock , 26/05/2022
+nya41 , Nayutalien , Discommunication Alien , Vinyl , Chiptune , 08/09/2018
+cse22 , Casey Edwards , Devil Trigger , Vinyl , Drum and Bass , 13/01/2019
+wwk17 , Wowaka , Rolling Girl , Tape , Rock , 10/11/2014
+tmo06 , Tomoya Ohtani , His World , Vinyl , Rock , 13/10/2015
+nya42 , Nayutalien , Kawayo , CD , Japanese Pop , 23/09/2023
+hms22 , Hoshimachi Suisei , Andromeda , Vinyl , Rock , 11/11/2021
+hms23 , Hoshimachi Suisei , Stellar Stellar , Vinyl , Drum and Bass , 12/11/2021
+bbh13 , Bo Burnham , Eff , Vinyl , Classic , 14/10/2015
+cru01 , Crusher , Echo , Vinyl , Electro House , 18/07/2016
+cmg01 , Caramell , Caramelldansen , Vinyl , Eurodance , 23/04/2014
+cab01 , The Cab , Angel With a Shotgun , Vinyl , Rock , 25/12/2014
+ssk01 , Satsuki , Mesmerizer , CD , Electro House , 26/06/2024
